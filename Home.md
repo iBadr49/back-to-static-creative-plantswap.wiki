@@ -9,8 +9,3 @@
 [📥 | Integreren]()
 
 [🧩 | Testen]()
-
-
-***
-
-[🚀 | Side Generetor]()
