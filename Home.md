@@ -12,4 +12,4 @@
 
 ***
 
-[Presenteren](https://github.com/iBadr49/back-to-static-creative-plantswap/wiki/Presenteren)
+[Presenteren](https://github.com/iBadr49/back-to-static-creative-plantswap/wiki/Prensenteren)
