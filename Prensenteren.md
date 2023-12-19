@@ -1,4 +1,4 @@
-# Week I
+# Week 1
 
 Op 6 december heb ik mijn werk aan mijn medestudenten gepresenteerd en uitleg gegeven over mijn thema en hoe ik probeerde het te implementeren. Cyd heeft me ook enkele inzichten gegeven over hoe ik mijn animatie kon verbeteren. Vandaag, op 8 december, heb ik mijn animatie aan een groepje eerstejaars studenten laten zien. Ze vonden mijn thema ook uitdagend om te implementeren, ik heb ook mijn werk aan mijn eigen groepje laten zien.
 
