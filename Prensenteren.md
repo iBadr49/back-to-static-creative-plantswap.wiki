@@ -10,3 +10,6 @@ Hieronder een image van mij tijdens het presenteren.
 
 # Week 2
 Op 13 december heb ik mijn werk aan mijn medestudenten en docent gepresenteerd waar ik ging uitleggen wat ik precies heb gemaakt tot dat moment en wat ik nog wilde maken, ik heb wat feedback en ideeën gekregen die ik ik gebruik van kan maken.
+
+# Week 3
+Ik heb op 20/12 mijn werk van spike 3 laten zien en issue van andere studenten gekregen. Die ik ook heb verwerkt op mijn eigen manier.
